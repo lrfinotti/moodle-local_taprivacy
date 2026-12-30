@@ -15,7 +15,7 @@ Install the ZIP from **Site administration → Plugins → Install plugins**.
 Or, from the top folder of your Moodle code, clone the repository into `public/local/taprivacy` and then visit **Site administration → Notifications**:
 
 ```bash
-git clone <repository URL> public/local/taprivacy
+git clone https://github.com/lrfinotti/moodle-local_taprivacy.git public/local/taprivacy
 ```
 
 The folder must be named `taprivacy`.
